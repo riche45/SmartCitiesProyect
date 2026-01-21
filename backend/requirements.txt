@@ -1,0 +1,65 @@
+# ============================================
+# FastAPI Core
+# ============================================
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.0  # Validación de emails para Pydantic EmailStr
+
+# ============================================
+# Database
+# ============================================
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9  # PostgreSQL driver
+asyncpg==0.29.0  # Async PostgreSQL
+
+# ============================================
+# Authentication & Security
+# ============================================
+python-jose[cryptography]==3.3.0  # JWT
+passlib[bcrypt]==1.7.4  # Password hashing
+bcrypt==4.0.1  # Versión compatible con passlib
+python-multipart==0.0.6  # Form data
+
+# ============================================
+# Redis (Cache & Sessions)
+# ============================================
+redis==5.0.1
+hiredis==2.3.2  # Parser más rápido para Redis
+
+# ============================================
+# Email
+# ============================================
+python-decouple==3.8  # Environment variables
+emails==0.6  # Email templates
+
+# ============================================
+# Image Processing & Cloud Storage
+# ============================================
+pillow==10.2.0  # Image manipulation
+python-magic==0.4.27  # File type detection
+cloudinary==1.40.0  # Cloudinary SDK for image uploads
+
+# ============================================
+# Utilities
+# ============================================
+python-slugify==8.0.1  # URL-friendly strings
+pytz==2023.3  # Timezone support
+
+# ============================================
+# Development
+# ============================================
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0  # Testing async
+black==23.12.1  # Code formatting
+flake8==7.0.0  # Linting
+mypy==1.8.0  # Type checking
+
+# ============================================
+# Monitoring (opcional)
+# ============================================
+prometheus-client==0.19.0  # Metrics
+

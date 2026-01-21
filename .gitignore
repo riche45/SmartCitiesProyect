@@ -63,3 +63,19 @@ tmp/
 temp/
 *.tmp
 
+# Context and personal development notes (NOT for GitHub)
+zContext-project/
+
+# Additional security
+*.pem
+*.key
+*.cert
+.env.*.local
+config/secrets.yml
+secrets/
+
+# IDE specific
+.cursor/
+*.sublime-workspace
+*.sublime-project
+
